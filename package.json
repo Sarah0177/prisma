@@ -1,18 +1,33 @@
 {
-  "name": "prisma-demo",
+  "name": "prisma-postgres",
   "version": "1.0.0",
-  "description": "",
+  "description": "prisma postgreSQL",
   "main": "index.js",
+  "type": "module",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1"
   },
-  "keywords": [],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Sarah0177/prisma.git"
+  },
   "author": "",
   "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/Sarah0177/prisma/issues"
+  },
+  "homepage": "https://github.com/Sarah0177/prisma#readme",
   "devDependencies": {
-    "prisma": "5.16.2"
+    "@types/node": "^24.10.1",
+    "@types/pg": "^8.15.6",
+    "prisma": "^7.0.1",
+    "tsx": "^4.21.0",
+    "typescript": "^5.9.3"
   },
   "dependencies": {
-    "@prisma/client": "5.16.2"
+    "@prisma/adapter-pg": "^7.0.1",
+    "@prisma/client": "^7.0.1",
+    "dotenv": "^17.2.3",
+    "pg": "^8.16.3"
   }
 }
